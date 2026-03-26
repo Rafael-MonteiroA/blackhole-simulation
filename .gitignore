@@ -1,0 +1,14 @@
+# executáveis
+*.exe
+*.out
+*.o
+
+# build
+build/
+
+# vscode
+.vscode/
+
+# sistema
+.DS_Store
+Thumbs.db
